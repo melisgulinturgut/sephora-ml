@@ -2,8 +2,6 @@
 
 **Bir Veri Kümesi, Üç Problem: Sınıflandırma, Regresyon ve Kümeleme**
 
-Balıkesir Üniversitesi, Bilgisayar Mühendisliği Bölümü
-
 Bu depo, Sephora ürün verisi üzerinde aynı veri kümesinden üç farklı makine öğrenmesi problemini çözen çalışmanın kodunu içerir.
 
 | Görev | Hedef | Soru |
